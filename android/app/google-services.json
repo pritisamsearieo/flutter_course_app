@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "913889492021",
+    "project_id": "flutter-course-a1b88",
+    "storage_bucket": "flutter-course-a1b88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:913889492021:android:0e25dff411ce1a46ca857c",
+        "android_client_info": {
+          "package_name": "com.example.my_udemy_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "913889492021-ln362o1s31udl2sls2tmuim8op3us90e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.my_udemy_app",
+            "certificate_hash": "0f0cfd9767cea034cddfd97c941a89a1822e269c"
+          }
+        },
+        {
+          "client_id": "913889492021-rb6puab5no2sb3famhtb6v7gbq9b5pr4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYijuKYcxDRMqp1PplJ3XSIIgu0ukuEfY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "913889492021-rb6puab5no2sb3famhtb6v7gbq9b5pr4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "913889492021-r7rb91b2g0i65efq1d97fsdpgv0q4i0l.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.myUdemyApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
